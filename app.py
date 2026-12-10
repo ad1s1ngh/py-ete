@@ -104,10 +104,6 @@ st.subheader("Dataset Information")
 st.write("Shape:", df.shape)
 st.dataframe(df.dtypes.astype(str))
 
-# Handle missing values
-st.subheader("Handling Missing Values")
-st.write(df.isnull().sum())
-
 # Calculate statistics
 exam_scores = df['exam_score']
 hours_studied = df['hours_studied']
