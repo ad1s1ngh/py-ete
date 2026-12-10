@@ -5,8 +5,8 @@ import sqlite3
 import random
 
 
-CSV_PATH = '/home/aditya/MCA/EXAM/Pyprogramming ETE/StudentPerformanceFactors.csv'
-DB_PATH = '/home/aditya/MCA/EXAM/Pyprogramming ETE/student_performance.db'
+CSV_PATH = 'StudentPerformanceFactors.csv'
+DB_PATH = 'student_performance.db'
 
 data = pd.read_csv(CSV_PATH)
 data.columns = data.columns.str.strip().str.lower()
